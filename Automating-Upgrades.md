@@ -2,8 +2,8 @@
 
 This guide explains how to use a PowerShell script to automate the upgrade process of an **Octopus Deploy** server. The script downloads the latest version of Octopus, places the server in maintenance mode, backs up relevant data, performs the upgrade, and then exits maintenance mode. Below is a detailed step-by-step instruction on how to configure and run the script.
 
-Script: [AutomatingUpgrades.ps1](https://github.com/RoBeDi/PowerShell/blob/master/AutomatingUpgrades.ps1)
 ---
+Script: [AutomatingUpgrades.ps1](https://github.com/RoBeDi/PowerShell/blob/master/AutomatingUpgrades.ps1)
 
 ### **Prerequisites**
 Before running the script, ensure you have:
