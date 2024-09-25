@@ -2,6 +2,8 @@
 
 This guide provides instructions on how to use the PowerShell script to automate a staged upgrade process for an **Octopus Deploy** server. The script handles downloading, backing up, upgrading, and restarting the server incrementally through several versions, ensuring a smooth and stable upgrade with minimal downtime.
 
+Original script location: [Upgrading single node Octopus Deploy instances](https://octopus.com/docs/administration/upgrading/guide/automate-upgrades#upgrading-single-node-octopus-deploy-instances)
+
 ## **Prerequisites**
 Before running the script, make sure you have the following:
 - **Octopus Deploy API Key**: This is required for authentication and managing the server.
