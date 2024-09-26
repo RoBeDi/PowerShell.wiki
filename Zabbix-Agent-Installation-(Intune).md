@@ -15,6 +15,29 @@ Before using this script, the following preparations and considerations must be 
 2. **Location of Script and Configuration Files**: You must know where your PowerShell script and configuration files are located within your network.
 3. **Administrator Privileges**: Ensure that you have administrator rights on the machine where you will run the script.
 
+### Updating the Zabbix Agent Version
+
+In the script, the `$version` variable defines the version of the Zabbix Agent that will be downloaded and installed. This variable needs to be updated whenever a new version of the Zabbix Agent is released. 
+
+#### Instruction:
+- **Locate the `$version` variable**: In the script, find the line where `$version` is defined. The current value might look like this:
+  
+  ```powershell
+  $version = "7.0.4"
+  ```
+
+- **Update the version**: Replace the existing value with the new version number that Zabbix has published. You can find the latest version on the official Zabbix website or download page.
+
+- **Example**: If the new version is `7.0.5`, modify the line as follows:
+  
+  ```powershell
+  $version = "7.0.5"
+  ```
+
+By ensuring that the `$version` variable is updated with each new release, the script will always install the latest stable version of the Zabbix Agent. This ensures compatibility with the Zabbix server and helps maintain security and performance improvements provided by the updates.
+
+Remember to test the script in a non-production environment after any version changes to confirm the installation process functions correctly with the new Zabbix Agent version.
+
 ### Modifications Required Before Use
 
 Certain parts of the script need to be customized to reflect your organization's environment:
