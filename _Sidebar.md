@@ -11,4 +11,4 @@
 
 ## Zabbix
 
-- [[Zabbix Agent Installation and Configuration Script]]
+- [[Zabbix Agent Installation]]
