@@ -12,3 +12,4 @@
 ## Zabbix
 
 - [[Zabbix Agent Installation]]
+- [[Zabbix Agent Installation (Intune)]]
