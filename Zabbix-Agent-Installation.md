@@ -1,6 +1,6 @@
 ## Overview
 
-This manual provides a detailed guide for automating the installation and configuration of the Zabbix Agent on Windows machines using a PowerShell script. The script automates various steps, including downloading the correct Zabbix Agent version, managing its service, and configuring its settings. It is designed to be used in environments where Zabbix is already in use, either with a Zabbix server or a Zabbix proxy.
+This manual provides a detailed guide for automating the installation and configuration of the Zabbix Agent on domain-joined Windows machines using a PowerShell script. The script automates various steps, including downloading the correct Zabbix Agent version, managing its service, and configuring its settings. It is designed to be used in environments where Zabbix is already in use, either with a Zabbix server or a Zabbix proxy.
 
 ![Static Badge](https://img.shields.io/badge/release-public-green?style=plastic)
 ![Static Badge](https://img.shields.io/badge/script-powershell-blue?style=plastic)
