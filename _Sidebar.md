@@ -6,7 +6,7 @@
 
 ## Octopus
 
-## Zabbix
-
 - [[Automating Upgrades]]
 - [[Automating Staged Upgrades]]
+
+## Zabbix
