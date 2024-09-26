@@ -10,3 +10,5 @@
 - [[Automating Staged Upgrades]]
 
 ## Zabbix
+
+- [[Zabbix Agent Installation and Configuration Script]]
