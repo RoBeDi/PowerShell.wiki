@@ -5,6 +5,8 @@ Welcome to the PowerShell wiki!
 
 # Active Directory
 
+# Octopus
+
 ## Automating Staged Upgrades for Octopus Deploy
 
 This guide provides instructions on how to use the PowerShell script to automate a staged upgrade process for an **Octopus Deploy** server. The script handles downloading, backing up, upgrading, and restarting the server incrementally through several versions, ensuring a smooth and stable upgrade with minimal downtime.
@@ -166,7 +168,5 @@ The script includes error handling and retry logic:
 By following this work instruction, you will be able to automate the staged upgrade process of an Octopus Deploy server, ensuring that each upgrade step is applied incrementally with minimal downtime and risk.
 
 </details>
-
-# Octopus
 
 # Zabbix
