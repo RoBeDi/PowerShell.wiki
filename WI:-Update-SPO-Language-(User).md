@@ -26,7 +26,7 @@ This work instruction describes how to configure the "Update SPO Language (User)
 
 6. **Add the PowerShell Script**
    - Go to the **Script** tab, and click **Add PowerShell Script**.
-   - Copy and paste the provided PowerShell script into the script editor.
+   - Copy and paste the provided PowerShell script [Update_SPO_Language_User.ps1](https://github.com/RoBeDi/PowerShell/blob/master/Adaxes/Update_SPO_Language_User.ps1) into the script editor.
 
 7. **Configure the Parameters**
    - Ensure the script is correctly linked with your environment by configuring:
