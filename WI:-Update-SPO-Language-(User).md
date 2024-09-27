@@ -1,5 +1,9 @@
 This work instruction describes how to configure the "Update SPO Language (User)" Custom Command in Adaxes to update the language settings of a user in SharePoint Online (SPO) using PowerShell.
 
+![Static Badge](https://img.shields.io/badge/release-public-green?style=plastic)
+![Static Badge](https://img.shields.io/badge/script-adaxes-blue?style=plastic)
+![Static Badge](https://img.shields.io/badge/script-powershell-blue?style=plastic)
+
 ### Prerequisites:
 - Ensure that the **Adaxes Service** is installed and configured.
 - **Azure AD Connector** for SharePoint Online should be set up in Adaxes for retrieving the access token.
