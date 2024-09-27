@@ -4,6 +4,10 @@
 
 ## Active Directory
 
+## Adaxes
+
+- [[Update SPO Language (User)]]
+
 ## Octopus
 
 - [[Automating Upgrades]]
