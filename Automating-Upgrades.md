@@ -9,7 +9,7 @@ Based on original script: [Upgrading single node Octopus Deploy instances](https
 ![Static Badge](https://img.shields.io/badge/release-public-green?style=plastic)
 ![Static Badge](https://img.shields.io/badge/script-powershell-blue?style=plastic)
 
-Script: [AutomatingUpgrades.ps1](https://github.com/RoBeDi/PowerShell/blob/master/AutomatingUpgrades.ps1)
+Script: [AutomatingUpgrades.ps1](https://github.com/RoBeDi/PowerShell/blob/master/Octopus/AutomatingUpgrades.ps1)
 
 ### **Prerequisites**
 Before running the script, ensure you have:
